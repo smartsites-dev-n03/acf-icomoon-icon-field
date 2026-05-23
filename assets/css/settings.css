@@ -1,0 +1,698 @@
+/* ================================================================
+   ACF Icomoon Icon Field — Settings Page
+   ================================================================ */
+
+:root {
+	--ico-blue:        #2271b1;
+	--ico-blue-dark:   #135e96;
+	--ico-blue-light:  #e8f1f9;
+	--ico-green:       #00a32a;
+	--ico-green-bg:    #edfaef;
+	--ico-amber:       #b45309;
+	--ico-amber-bg:    #fef9ee;
+	--ico-red:         #d63638;
+	--ico-border:      #dcdcde;
+	--ico-bg:          #f0f0f1;
+	--ico-bg-hover:    #f6f7f7;
+	--ico-text:        #1d2327;
+	--ico-muted:       #646970;
+	--ico-radius:      6px;
+	--ico-shadow:      0 1px 4px rgba(0, 0, 0, 0.08);
+	--ico-shadow-md:   0 4px 12px rgba(0, 0, 0, 0.10);
+}
+
+/* ---- Wrapper ---- */
+.acf-icomoon-settings-wrap {
+	max-width: 1100px;
+	margin: 20px 20px 40px 0;
+}
+
+/* ================================================================
+   Hero Header
+   ================================================================ */
+.acf-icomoon-hero {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 20px;
+	padding: 28px 32px;
+	background: linear-gradient(135deg, #1d2327 0%, #2c3338 100%);
+	border-radius: var(--ico-radius) var(--ico-radius) 0 0;
+	flex-wrap: wrap;
+}
+
+.acf-icomoon-hero-left {
+	display: flex;
+	align-items: center;
+	gap: 16px;
+}
+
+.acf-icomoon-hero-logo {
+	width: 52px;
+	height: 52px;
+	background: rgba(255, 255, 255, 0.08);
+	border: 1px solid rgba(255, 255, 255, 0.12);
+	border-radius: 12px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	flex-shrink: 0;
+}
+
+.acf-icomoon-hero-logo .dashicons {
+	font-size: 28px;
+	width: 28px;
+	height: 28px;
+	color: var(--ico-blue);
+}
+
+.acf-icomoon-hero-text h1 {
+	color: #fff !important;
+	font-size: 22px !important;
+	font-weight: 600 !important;
+	margin: 0 0 4px 0 !important;
+	padding: 0 !important;
+	line-height: 1.3 !important;
+}
+
+.acf-icomoon-hero-text p {
+	margin: 0;
+	font-size: 13px;
+	color: rgba(255, 255, 255, 0.55);
+	line-height: 1.4;
+}
+
+.acf-icomoon-hero-right {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	flex-wrap: wrap;
+}
+
+/* Badges */
+.acf-icomoon-badge {
+	display: inline-flex;
+	align-items: center;
+	gap: 5px;
+	padding: 5px 12px;
+	border-radius: 20px;
+	font-size: 12px;
+	font-weight: 600;
+	line-height: 1;
+	white-space: nowrap;
+}
+
+.acf-icomoon-badge .dashicons {
+	font-size: 14px;
+	width: 14px;
+	height: 14px;
+}
+
+.acf-icomoon-badge-version {
+	background: rgba(255, 255, 255, 0.10);
+	color: rgba(255, 255, 255, 0.65);
+	border: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.acf-icomoon-badge-success {
+	background: var(--ico-green-bg);
+	color: var(--ico-green);
+}
+
+.acf-icomoon-badge-warning {
+	background: var(--ico-amber-bg);
+	color: var(--ico-amber);
+}
+
+/* ================================================================
+   Content Area
+   ================================================================ */
+.acf-icomoon-content {
+	background: #f6f7f7;
+	border: 1px solid var(--ico-border);
+	border-top: none;
+	border-radius: 0 0 var(--ico-radius) var(--ico-radius);
+	padding: 24px;
+}
+
+/* ================================================================
+   Notices
+   ================================================================ */
+.acf-icomoon-content .notice {
+	margin: 0 0 20px 0;
+	border-radius: var(--ico-radius);
+}
+
+/* ================================================================
+   Two-column layout
+   ================================================================ */
+.acf-icomoon-layout {
+	display: grid;
+	grid-template-columns: 1fr 300px;
+	gap: 20px;
+	align-items: start;
+	margin-bottom: 20px;
+}
+
+@media (max-width: 960px) {
+	.acf-icomoon-layout {
+		grid-template-columns: 1fr;
+	}
+}
+
+/* ================================================================
+   Cards
+   ================================================================ */
+.acf-icomoon-card {
+	background: #fff;
+	border: 1px solid var(--ico-border);
+	border-radius: var(--ico-radius);
+	box-shadow: var(--ico-shadow);
+	overflow: hidden;
+}
+
+.acf-icomoon-card + .acf-icomoon-card {
+	margin-top: 16px;
+}
+
+.acf-icomoon-card-header {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 12px;
+	padding: 14px 20px;
+	border-bottom: 1px solid var(--ico-border);
+	background: #fafafa;
+	flex-wrap: wrap;
+}
+
+.acf-icomoon-card-header h2 {
+	margin: 0;
+	font-size: 14px;
+	font-weight: 600;
+	color: var(--ico-text);
+	display: flex;
+	align-items: center;
+	gap: 7px;
+}
+
+.acf-icomoon-card-header h2 .dashicons {
+	font-size: 16px;
+	width: 16px;
+	height: 16px;
+	color: var(--ico-muted);
+}
+
+.acf-icomoon-card-body {
+	padding: 20px;
+}
+
+/* ================================================================
+   Form Fields
+   ================================================================ */
+.acf-icomoon-field-group {
+	display: flex;
+	flex-direction: column;
+	gap: 18px;
+}
+
+.acf-icomoon-field label {
+	display: block;
+	font-size: 13px;
+	font-weight: 600;
+	color: var(--ico-text);
+	margin-bottom: 6px;
+}
+
+.acf-icomoon-field label .required {
+	color: var(--ico-red);
+	margin-left: 2px;
+}
+
+.acf-icomoon-field input[type="text"] {
+	display: block;
+	width: 100%;
+	height: 38px;
+	padding: 8px 12px;
+	font-size: 13px;
+	color: var(--ico-text);
+	background: #fff;
+	border: 1px solid #8c8f94;
+	border-radius: 4px;
+	box-sizing: border-box;
+	transition: border-color 0.15s, box-shadow 0.15s;
+	font-family: Consolas, Monaco, 'Courier New', monospace;
+}
+
+.acf-icomoon-field input[type="text"]:focus {
+	border-color: var(--ico-blue);
+	box-shadow: 0 0 0 1px var(--ico-blue);
+	outline: none;
+}
+
+.acf-icomoon-field-desc {
+	margin: 6px 0 0 0;
+	font-size: 12px;
+	color: var(--ico-muted);
+	line-height: 1.5;
+}
+
+.acf-icomoon-field-desc code {
+	background: var(--ico-bg);
+	padding: 1px 5px;
+	border-radius: 3px;
+	font-size: 11px;
+	color: #c0392b;
+}
+
+.acf-icomoon-form-footer {
+	padding-top: 20px;
+	border-top: 1px solid var(--ico-border);
+	margin-top: 20px;
+	display: flex;
+	align-items: center;
+	justify-content: flex-end;
+}
+
+.acf-icomoon-btn-primary {
+	display: inline-flex;
+	align-items: center;
+	gap: 6px;
+	padding: 0 20px;
+	height: 38px;
+	background: var(--ico-blue);
+	color: #fff;
+	border: none;
+	border-radius: 4px;
+	font-size: 13px;
+	font-weight: 600;
+	cursor: pointer;
+	transition: background 0.15s;
+	text-decoration: none;
+}
+
+.acf-icomoon-btn-primary:hover {
+	background: var(--ico-blue-dark);
+	color: #fff;
+}
+
+.acf-icomoon-btn-primary .dashicons {
+	font-size: 16px;
+	width: 16px;
+	height: 16px;
+}
+
+/* ================================================================
+   Sidebar — Stats card
+   ================================================================ */
+.acf-icomoon-stats-grid {
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+	gap: 1px;
+	background: var(--ico-border);
+}
+
+.acf-icomoon-stat {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	padding: 20px 16px;
+	background: #fff;
+	text-align: center;
+}
+
+.acf-icomoon-stat-num {
+	display: block;
+	font-size: 26px;
+	font-weight: 700;
+	color: var(--ico-blue);
+	line-height: 1;
+	margin-bottom: 4px;
+	word-break: break-all;
+}
+
+.acf-icomoon-stat-label {
+	font-size: 11px;
+	font-weight: 500;
+	color: var(--ico-muted);
+	text-transform: uppercase;
+	letter-spacing: 0.5px;
+}
+
+/* ================================================================
+   Sidebar — Info / How it works
+   ================================================================ */
+.acf-icomoon-steps {
+	margin: 0;
+	padding: 0 0 0 18px;
+	list-style: decimal;
+}
+
+.acf-icomoon-steps li {
+	font-size: 13px;
+	color: var(--ico-muted);
+	line-height: 1.6;
+	margin-bottom: 8px;
+}
+
+.acf-icomoon-steps li:last-child {
+	margin-bottom: 0;
+}
+
+.acf-icomoon-steps a {
+	color: var(--ico-blue);
+	text-decoration: none;
+}
+
+.acf-icomoon-steps a:hover {
+	text-decoration: underline;
+}
+
+.acf-icomoon-steps code {
+	background: var(--ico-bg);
+	padding: 1px 5px;
+	border-radius: 3px;
+	font-size: 11px;
+	color: #c0392b;
+}
+
+.acf-icomoon-steps strong {
+	color: var(--ico-text);
+}
+
+/* ================================================================
+   Gallery Card
+   ================================================================ */
+.acf-icomoon-gallery-card {
+	margin-top: 0;
+}
+
+.acf-icomoon-gallery-toolbar {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+	flex-wrap: wrap;
+}
+
+/* Search box */
+.acf-icomoon-search-box {
+	position: relative;
+	display: flex;
+	align-items: center;
+}
+
+.acf-icomoon-search-box .dashicons {
+	position: absolute;
+	left: 9px;
+	font-size: 16px;
+	width: 16px;
+	height: 16px;
+	color: var(--ico-muted);
+	pointer-events: none;
+}
+
+.acf-icomoon-search-box input[type="text"] {
+	height: 32px;
+	padding: 4px 30px 4px 32px;
+	font-size: 13px;
+	border: 1px solid #8c8f94;
+	border-radius: 4px;
+	width: 220px;
+	box-sizing: border-box;
+	transition: border-color 0.15s, box-shadow 0.15s;
+	background: #fff;
+}
+
+.acf-icomoon-search-box input[type="text"]:focus {
+	border-color: var(--ico-blue);
+	box-shadow: 0 0 0 1px var(--ico-blue);
+	outline: none;
+}
+
+.acf-icomoon-search-clear {
+	position: absolute;
+	right: 6px;
+	background: none;
+	border: none;
+	cursor: pointer;
+	color: var(--ico-muted);
+	font-size: 16px;
+	line-height: 1;
+	padding: 0;
+	width: 18px;
+	height: 18px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	border-radius: 50%;
+	transition: color 0.15s, background 0.15s;
+}
+
+.acf-icomoon-search-clear:hover {
+	color: var(--ico-red);
+	background: #fde8e8;
+}
+
+.acf-icomoon-result-count {
+	font-size: 12px;
+	color: var(--ico-muted);
+	white-space: nowrap;
+}
+
+/* ================================================================
+   Gallery Grid + Items
+   ================================================================ */
+.acf-icomoon-gallery-body {
+	padding: 16px;
+	max-height: 540px;
+	overflow-y: auto;
+}
+
+.acf-icomoon-gallery-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(110px, 1fr));
+	gap: 10px;
+}
+
+@media (max-width: 782px) {
+	.acf-icomoon-gallery-grid {
+		grid-template-columns: repeat(auto-fill, minmax(90px, 1fr));
+	}
+}
+
+/* ---- Card ---- */
+.acf-icomoon-gallery-item {
+	position: relative;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	padding: 18px 10px 12px;
+	background: #fff;
+	border: 1px solid var(--ico-border);
+	border-radius: var(--ico-radius);
+	cursor: pointer;
+	user-select: none;
+	transition: border-color 0.18s, box-shadow 0.18s, transform 0.18s;
+	text-align: center;
+	overflow: hidden;
+	outline: none;
+}
+
+.acf-icomoon-gallery-item:hover,
+.acf-icomoon-gallery-item:focus-visible {
+	border-color: var(--ico-blue);
+	box-shadow: 0 4px 12px rgba(34, 113, 177, 0.14);
+	transform: translateY(-2px);
+}
+
+/* Slide-up "Copy class" overlay — revealed on hover */
+.acf-icomoon-gallery-item::after {
+	content: 'Copy class';
+	position: absolute;
+	inset: auto 0 0 0;
+	background: var(--ico-blue);
+	color: #fff;
+	font-size: 10px;
+	font-weight: 600;
+	letter-spacing: 0.3px;
+	padding: 5px 0;
+	text-align: center;
+	transform: translateY(100%);
+	transition: transform 0.18s ease;
+}
+
+.acf-icomoon-gallery-item:hover::after,
+.acf-icomoon-gallery-item:focus-visible::after {
+	transform: translateY(0);
+}
+
+/* Copied state */
+.acf-icomoon-gallery-item.is-copied {
+	border-color: var(--ico-green);
+	box-shadow: 0 0 0 3px rgba(0, 163, 42, 0.12);
+	transform: translateY(-2px);
+}
+
+.acf-icomoon-gallery-item.is-copied::after {
+	content: '\2713  Copied!';
+	background: var(--ico-green);
+	transform: translateY(0);
+}
+
+/* ---- Icon preview box ---- */
+.acf-icomoon-gallery-icon {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	width: 48px;
+	height: 48px;
+	background: var(--ico-bg);
+	border-radius: 10px;
+	margin-bottom: 10px;
+	transition: background 0.18s;
+	flex-shrink: 0;
+}
+
+.acf-icomoon-gallery-item:hover .acf-icomoon-gallery-icon,
+.acf-icomoon-gallery-item:focus-visible .acf-icomoon-gallery-icon {
+	background: var(--ico-blue-light);
+}
+
+.acf-icomoon-gallery-item.is-copied .acf-icomoon-gallery-icon {
+	background: var(--ico-green-bg);
+}
+
+.acf-icomoon-gallery-icon i {
+	font-size: 26px;
+	color: #3c434a;
+	line-height: 1;
+	transition: color 0.18s;
+}
+
+.acf-icomoon-gallery-item:hover .acf-icomoon-gallery-icon i,
+.acf-icomoon-gallery-item:focus-visible .acf-icomoon-gallery-icon i {
+	color: var(--ico-blue);
+}
+
+.acf-icomoon-gallery-item.is-copied .acf-icomoon-gallery-icon i {
+	color: var(--ico-green);
+}
+
+/* ---- Icon name ---- */
+.acf-icomoon-gallery-name {
+	display: block;
+	font-size: 11px;
+	font-weight: 600;
+	color: var(--ico-text);
+	margin-bottom: 5px;
+	word-break: break-all;
+	line-height: 1.3;
+	width: 100%;
+}
+
+/* ---- Class badge (always visible) ---- */
+.acf-icomoon-gallery-class {
+	display: block;
+	width: 100%;
+	font-family: Consolas, Monaco, 'Courier New', monospace;
+	font-size: 9.5px;
+	color: var(--ico-muted);
+	background: var(--ico-bg);
+	border: 1px solid var(--ico-border);
+	border-radius: 3px;
+	padding: 3px 5px;
+	overflow: hidden;
+	text-overflow: ellipsis;
+	white-space: nowrap;
+	box-sizing: border-box;
+	transition: background 0.18s, color 0.18s, border-color 0.18s;
+}
+
+.acf-icomoon-gallery-item:hover .acf-icomoon-gallery-class,
+.acf-icomoon-gallery-item:focus-visible .acf-icomoon-gallery-class {
+	background: var(--ico-blue-light);
+	border-color: rgba(34, 113, 177, 0.3);
+	color: var(--ico-blue);
+}
+
+.acf-icomoon-gallery-item.is-copied .acf-icomoon-gallery-class {
+	background: var(--ico-green-bg);
+	border-color: rgba(0, 163, 42, 0.3);
+	color: var(--ico-green);
+}
+
+/* ---- No-results state ---- */
+.acf-icomoon-no-results {
+	text-align: center;
+	padding: 40px 20px;
+	color: var(--ico-muted);
+}
+
+.acf-icomoon-no-results .dashicons {
+	font-size: 36px;
+	width: 36px;
+	height: 36px;
+	display: block;
+	margin: 0 auto 10px;
+	opacity: 0.3;
+}
+
+.acf-icomoon-no-results p {
+	margin: 0;
+	font-size: 13px;
+}
+
+/* ---- Scrollbar ---- */
+.acf-icomoon-gallery-body::-webkit-scrollbar {
+	width: 5px;
+}
+
+.acf-icomoon-gallery-body::-webkit-scrollbar-track {
+	background: var(--ico-bg);
+}
+
+.acf-icomoon-gallery-body::-webkit-scrollbar-thumb {
+	background: #c3c4c7;
+	border-radius: 3px;
+}
+
+.acf-icomoon-gallery-body::-webkit-scrollbar-thumb:hover {
+	background: var(--ico-muted);
+}
+
+/* ================================================================
+   Toast Notification
+   ================================================================ */
+.acf-icomoon-toast {
+	position: fixed;
+	bottom: 28px;
+	right: 28px;
+	z-index: 99999;
+	display: inline-flex;
+	align-items: center;
+	gap: 8px;
+	padding: 10px 16px;
+	background: #1d2327;
+	color: #fff;
+	border-radius: var(--ico-radius);
+	font-size: 13px;
+	font-weight: 500;
+	box-shadow: 0 4px 16px rgba(0, 0, 0, 0.25);
+	opacity: 0;
+	transform: translateY(8px);
+	transition: opacity 0.2s ease, transform 0.2s ease;
+	pointer-events: none;
+}
+
+.acf-icomoon-toast.is-visible {
+	opacity: 1;
+	transform: translateY(0);
+}
+
+.acf-icomoon-toast .dashicons {
+	font-size: 16px;
+	width: 16px;
+	height: 16px;
+	color: var(--ico-green);
+}

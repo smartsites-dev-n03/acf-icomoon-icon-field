@@ -1,0 +1,279 @@
+/* === ACF Icomoon Icon Picker === */
+
+.acf-icomoon-picker-wrap {
+	position: relative;
+	display: block;
+	width: 100%;
+	max-width: 480px;
+}
+
+/* ---- Trigger Button ---- */
+.acf-icomoon-trigger {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	padding: 5px 8px 5px 6px;
+	background: #fff;
+	border: 1px solid #8c8f94;
+	border-radius: 4px;
+	cursor: pointer;
+	min-height: 40px;
+	box-sizing: border-box;
+	transition: border-color 0.15s, box-shadow 0.15s;
+	user-select: none;
+}
+
+.acf-icomoon-trigger:hover {
+	border-color: #2271b1;
+}
+
+.acf-icomoon-trigger.is-open {
+	border-color: #2271b1;
+	box-shadow: 0 0 0 1px #2271b1;
+	border-radius: 4px 4px 0 0;
+}
+
+/* Icon preview box inside the trigger */
+.acf-icomoon-trigger-preview {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	width: 28px;
+	height: 28px;
+	background: #f0f6fc;
+	border: 1px solid #dcdfe4;
+	border-radius: 4px;
+	flex-shrink: 0;
+	color: #2271b1;
+}
+
+.acf-icomoon-trigger-preview i {
+	font-size: 16px;
+	line-height: 1;
+}
+
+.acf-icomoon-empty-icon {
+	font-size: 18px;
+	color: #c3c4c7;
+	line-height: 1;
+	font-style: normal;
+}
+
+/* Label text */
+.acf-icomoon-trigger-text {
+	flex: 1;
+	font-size: 13px;
+	color: #3c434a;
+	white-space: nowrap;
+	overflow: hidden;
+	text-overflow: ellipsis;
+}
+
+.acf-icomoon-trigger:not(.has-value) .acf-icomoon-trigger-text {
+	color: #a7aaad;
+}
+
+/* Chevron arrow */
+.acf-icomoon-trigger-arrow {
+	flex-shrink: 0;
+	color: #646970;
+	display: flex;
+	align-items: center;
+	transition: transform 0.2s ease;
+	pointer-events: none;
+}
+
+.acf-icomoon-trigger.is-open .acf-icomoon-trigger-arrow {
+	transform: rotate(180deg);
+}
+
+/* Clear button */
+.acf-icomoon-clear-btn {
+	flex-shrink: 0;
+	background: none;
+	border: none;
+	cursor: pointer;
+	color: #8c8f94;
+	font-size: 18px;
+	font-weight: 400;
+	line-height: 1;
+	padding: 0;
+	margin: 0;
+	width: 22px;
+	height: 22px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	border-radius: 50%;
+	transition: background 0.15s, color 0.15s;
+}
+
+.acf-icomoon-clear-btn:hover {
+	background: #f0f0f1;
+	color: #d63638;
+}
+
+/* ---- Picker Panel ---- */
+.acf-icomoon-panel {
+	position: absolute;
+	top: 100%;
+	left: 0;
+	right: 0;
+	z-index: 99999;
+	background: #fff;
+	border: 1px solid #2271b1;
+	border-top: none;
+	border-radius: 0 0 4px 4px;
+	box-shadow: 0 6px 16px rgba(0, 0, 0, 0.14);
+	min-width: 280px;
+}
+
+/* Search header */
+.acf-icomoon-panel-header {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	padding: 8px 10px;
+	border-bottom: 1px solid #f0f0f1;
+	background: #f9f9f9;
+}
+
+.acf-icomoon-search-input {
+	flex: 1;
+	height: 32px;
+	padding: 4px 8px;
+	border: 1px solid #8c8f94;
+	border-radius: 3px;
+	font-size: 13px;
+	outline: none;
+	box-sizing: border-box;
+	background: #fff;
+}
+
+.acf-icomoon-search-input:focus {
+	border-color: #2271b1;
+	box-shadow: 0 0 0 1px #2271b1;
+}
+
+.acf-icomoon-total-count {
+	font-size: 11px;
+	color: #a7aaad;
+	white-space: nowrap;
+}
+
+/* Icon grid */
+.acf-icomoon-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(70px, 1fr));
+	gap: 3px;
+	padding: 8px;
+	max-height: 288px;
+	overflow-y: auto;
+	overflow-x: hidden;
+}
+
+.acf-icomoon-grid-item {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: flex-start;
+	padding: 8px 4px 7px;
+	border: 1px solid transparent;
+	border-radius: 4px;
+	cursor: pointer;
+	text-align: center;
+	transition: background 0.1s ease, border-color 0.1s ease;
+	min-height: 56px;
+	box-sizing: border-box;
+}
+
+.acf-icomoon-grid-item:hover {
+	background: #f0f6fc;
+	border-color: #a7d0f5;
+}
+
+.acf-icomoon-grid-item.is-selected {
+	background: #dce9f5;
+	border-color: #2271b1;
+}
+
+.acf-icomoon-grid-item i {
+	font-size: 20px;
+	display: block;
+	margin-bottom: 5px;
+	color: #3c434a;
+	line-height: 1;
+}
+
+.acf-icomoon-grid-item.is-selected i {
+	color: #2271b1;
+}
+
+.acf-icomoon-grid-item span {
+	font-size: 9.5px;
+	color: #646970;
+	word-break: break-all;
+	line-height: 1.25;
+	width: 100%;
+	display: block;
+	overflow: hidden;
+	text-overflow: ellipsis;
+	white-space: nowrap;
+}
+
+.acf-icomoon-grid-item.is-selected span {
+	color: #2271b1;
+	font-weight: 600;
+}
+
+/* No results */
+.acf-icomoon-no-results {
+	grid-column: 1 / -1;
+	text-align: center;
+	color: #a7aaad;
+	font-size: 13px;
+	padding: 24px 10px;
+}
+
+/* Empty state (no icons configured) */
+.acf-icomoon-empty-state {
+	padding: 20px;
+	text-align: center;
+	color: #8c8f94;
+	font-size: 13px;
+}
+
+.acf-icomoon-empty-state a {
+	color: #2271b1;
+}
+
+/* Panel footer */
+.acf-icomoon-panel-footer {
+	padding: 5px 10px;
+	border-top: 1px solid #f0f0f1;
+	background: #f9f9f9;
+	border-radius: 0 0 4px 4px;
+}
+
+.acf-icomoon-visible-count {
+	font-size: 11px;
+	color: #a7aaad;
+}
+
+/* Scrollbar */
+.acf-icomoon-grid::-webkit-scrollbar {
+	width: 5px;
+}
+
+.acf-icomoon-grid::-webkit-scrollbar-track {
+	background: #f0f0f1;
+}
+
+.acf-icomoon-grid::-webkit-scrollbar-thumb {
+	background: #c3c4c7;
+	border-radius: 3px;
+}
+
+.acf-icomoon-grid::-webkit-scrollbar-thumb:hover {
+	background: #8c8f94;
+}
